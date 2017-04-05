@@ -1,1 +1,28 @@
-# Definitions
+Text Equivalent: series of consecutive texts that have occurred within a short time frame of each other from the same sender; for this analysis the time frame for blocking is 90 seconds. These objects have a representative timestamp associated with them which is calculating by averaging all of the constituent text timestamps. `[TextEquivalent.py](https://github.com/weAllWeGot/conversation-analytics/blob/master/src/convo_objects/TextEquivalent.py)`
+
+------------------------------------------------------------------------------------------------------------------
+
+the majority of the implementation for the following definitions can be found int `[metric_calculation.py](https://github.com/weAllWeGot/conversation-analytics/blob/master/src/calc_engine/metric_calculations.py)`
+
+
+Response Rate: Measured as a median response rates to a given participants messages in seconds. The suffix on the variable name tells you the relevant participant. Thus `response_rate_me` says how long 'Me' will wait before receiving a text message reply from the other person.
+
+Double Text Rate: The percentage of messages that you send that are double texts. Defined as sending a text and not receiving a response for longer than the time frame for blocking (defined in Text Equivalent). The plan is for this threshold to be configurable in the analysis.
+
+Emoji Rate: The percentage of Text Equivalents from a conversation participant sent that contain an emoji in them.
+
+Top 10 Emojis: The top 10 most used emojis (repeats in one Text Equivalent don't count more than once) from a conversation participant.
+
+
+Longest Drought: The longest amount of days that pass without an exchange between participants.
+
+Longest Streak: Number of consecutive days with text messages exchanged between participants.
+
+Average Length: The average length of Text Equivalents from a conversation participant sent measured by the number of words.
+
+Laugh Rate: The percentage of Text Equivalents sent from a conversation participant that contain some form of laughter.
+
+Curse Rate: The percentage of Text Equivalents from a conversation participant sent that contain some form of cursing.
+
+Link Rate: The percentage of Text Equivalents from a conversation participant sent that contain a link in them.
+
