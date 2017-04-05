@@ -1,6 +1,19 @@
 I'm still brainstorming what the most interesting visualization will be.
-Ideas: 
+# Visualization Ideas:
+ 
 - Comparison of median response time per conversation participant.
 - Check emoji rate and popular emojis on a per hour in the day basis & compare per participant.
 - Check laughter rate on a per hour in the day basis & compare per participant. (think 2 bars per hour)
 - Check double text rate on a per hour basis & compare per participant. (think 2 bars per hour)
+
+
+# Way Futuristic Flows
+- gather people's conversational data, with a relationship outcome
+- binary classification w/ logistic regression 
+- can we predict future relationship status/health ?
+- MLE gradient descent
+- Front end with web application to make visualization fun & pretty
+- desktop application 
+	-sends recorded metrics back to central database
+	-allows for beautiful visualization over time
+	-show trends and rank conversation engagement
