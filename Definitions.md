@@ -1,8 +1,8 @@
-Text Equivalent: series of consecutive texts that have occurred within a short time frame of each other from the same sender; for this analysis the time frame for blocking is 90 seconds. These objects have a representative timestamp associated with them which is calculating by averaging all of the constituent text timestamps. `[TextEquivalent.py](https://github.com/weAllWeGot/conversation-analytics/blob/master/src/convo_objects/TextEquivalent.py)`
+Text Equivalent: series of consecutive texts that have occurred within a short time frame of each other from the same sender; for this analysis the time frame for blocking is 90 seconds. These objects have a representative timestamp associated with them which is calculating by averaging all of the constituent text timestamps. The implementation can be found here: [TextEquivalent.py](https://github.com/weAllWeGot/conversation-analytics/blob/master/src/convo_objects/TextEquivalent.py)
 
 ------------------------------------------------------------------------------------------------------------------
 
-the majority of the implementation for the following definitions can be found int `[metric_calculation.py](https://github.com/weAllWeGot/conversation-analytics/blob/master/src/calc_engine/metric_calculations.py)`
+the majority of the implementation for the following definitions can be found here: [metric_calculation.py](https://github.com/weAllWeGot/conversation-analytics/blob/master/src/calc_engine/metric_calculations.py)
 
 
 Response Rate: Measured as a median response rates to a given participants messages in seconds. The suffix on the variable name tells you the relevant participant. Thus `response_rate_me` says how long 'Me' will wait before receiving a text message reply from the other person.
