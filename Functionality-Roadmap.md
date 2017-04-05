@@ -1,5 +1,5 @@
 I'm still brainstorming what the most interesting visualization will be.
-# Visualization Ideas:
+# Near Term Visualization Ideas:
  
 - Comparison of median response time per conversation participant.
 - Check emoji rate and popular emojis on a per hour in the day basis & compare per participant.
