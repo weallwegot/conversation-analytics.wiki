@@ -23,7 +23,7 @@ The percentage of messages that you send that are double texts. Defined as sendi
 The percentage of Text Equivalents from a conversation participant sent that contain an emoji in them.
 
 # Top 10 Emojis: 
-The top 10 most used emojis (repeats in one Text Equivalent don't count more than once) from a conversation participant.
+The top 10 most used emojis (repeats in one Text Equivalent don't count more than once) from a conversation participant. These are listed as their common names as defined by [Official Unicode CLDR Names](http://unicode.org/emoji/charts/full-emoji-list.html)
 
 # Longest Drought:
  The longest amount of days that pass without an exchange between participants.
