@@ -8,7 +8,3 @@ The plot below shows how the number of text equivalents sent on an hourly basis.
 The plot below shows how the number of text equivalents have increased over time.
 ![cumulative count of texts on a per hour basis](https://preview.ibb.co/cQBYbF/cumulative_texts.png)
 
-
-A text equivalent is defined by any string of consecutive texts that have occurred within a short time frame of each other from the same sender; for this analysis the time frame for blocking is 90 seconds.
-
-
