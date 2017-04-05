@@ -1,4 +1,4 @@
-I'm still brainstorming what the most interesting visualization will be.
+
 # Near Term Visualization Ideas:
  
 - Comparison of median response time per conversation participant.
