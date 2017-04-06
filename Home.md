@@ -2,4 +2,4 @@
 
 ## [Project Roadmap](https://github.com/weAllWeGot/conversation-analytics/wiki/Roadmap)
 
-## [Sample Results (Visualized)](https://github.com/weAllWeGot/conversation-analytics/wiki/SampleResults)
+## [Sample Results (Visualized)](https://github.com/weAllWeGot/conversation-analytics/wiki/Sample-Results)
