@@ -6,6 +6,24 @@
 ![img](https://image.ibb.co/j8kP0a/bokeh_plot_7.png)
 ![img](https://image.ibb.co/g3Ma6F/bokeh_plot_6.png)
 
+
+# Overall Emoji Usage
+
+top_emojis_Me:
+thinking face, face with rolling eyes,
+	person shrugging: dark skin tone, person shrugging,
+	pensive face, weary face, face with tears of joy,
+	smiling face with smiling eyes, hugging face,eyes
+
+
+top_emojis_Friend:
+weary face, face with tears of joy,
+	face with rolling eyes, expressionless face,
+	thinking face, person tipping hand: medium-dark skin tone,
+	skull, person tipping hand, OK hand: medium-dark skin tone,
+	hugging face
+
+
 # Double Text Rate Broken Down by Day of Week and Time of Day
 
 ![img](https://image.ibb.co/fygmDv/bokeh_plot_11.png)
@@ -57,7 +75,6 @@
 # How Many Texts Were Sent Cumulatively
 
 ![img](https://image.ibb.co/cxC40a/bokeh_plot_5.png)
-
 
 
 
