@@ -1,11 +1,12 @@
 
 # Near Term Visualization Ideas:
-- Volume of texts sent on a per hour basis (2 bars per hour)
-- Comparison of median response time per conversation participant on a per hour in a day basis (2 bars per hour)
-- Check emoji rate and popular emojis on a per hour in the day basis & compare per participant. (2 bars per hour)
-- Check laughter rate on a per hour in the day basis & compare per participant. (2 bars per hour)
-- Check double text rate on a per hour basis & compare per participant. (2 bars per hour)
-- Do all of the visualization listed above again but on a day of the week basis next. (2 bars per day of week)
+- ~~Volume of texts sent on a per hour basis (2 bars per hour)~~
+- ~~Comparison of median response time per conversation participant on a per hour in a day basis (2 bars per hour)~~
+- ~~Check emoji rate and popular emojis on a per hour in the day basis & compare per participant. (2 bars per hour)~~
+- ~~Check laughter rate on a per hour in the day basis & compare per participant. (2 bars per hour)~~
+- ~~Check double text rate on a per hour basis & compare per participant. (2 bars per hour)~~
+- ~~Do all of the visualization listed above again but on a day of the week basis next. (2 bars per day of week)~~
+- Find a way to visualize the top emojis used on a day of the week and hour to hour basis
 
 # Maybe Valuable to Add, But Also Maybe Not:
 
