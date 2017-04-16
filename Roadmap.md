@@ -7,6 +7,7 @@
 - ~~Check double text rate on a per hour basis & compare per participant. (2 bars per hour)~~
 - ~~Do all of the visualization listed above again but on a day of the week basis next. (2 bars per day of week)~~
 - Find a way to visualize the top emojis used on a day of the week and hour to hour basis
+- Instead of doing the break down by hour and day of week do a cumulative trending for other metrics besides number of texts sent. since that gives more macro view of changing dynamics.
 
 # Maybe Valuable to Add, But Also Maybe Not:
 
