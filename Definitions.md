@@ -21,7 +21,11 @@ The percentage of messages that you send that are double texts. Defined as sendi
 
 # Emoji Rate: 
 The percentage of Text Equivalents from a conversation participant sent that contain an emoji in them.
+
+
 regex:
+
+
 `ur'(\ud838[\udc50-\udfff])|([\ud839-\ud83d][\udc00-\udfff])|(\ud83e[\udc00-\udfbf])|([\udc50-\udfff]\ud838)|([\udc00-\udfff][\ud839-\ud83d])|([\udc00-\udfbf]\ud83e)'`
 
 # Top 10 Emojis: 
@@ -38,17 +42,22 @@ The top 10 most used emojis (repeats in one Text Equivalent don't count more tha
 
 # Laugh Rate:
  The percentage of Text Equivalents sent from a conversation participant that contain some form of laughter.
- regex:
+ 
+regex:
 
  `r'\b(a*ha+h[ha]*|o?l+o+l+[ol]*|lma[o]+)\b'`
 
 # Curse Rate:
  The percentage of Text Equivalents from a conversation participant sent that contain some form of cursing.
- regex:
+ 
+regex:
+
  `r'\b([s]+[h]+[i]+[t]+|[f]+[u]+[c]+[k]+|[b]+[i]+[t]+[c]+[h]+)\b'`
 
 # Link Rate:
  The percentage of Text Equivalents from a conversation participant sent that contain a link in them.
- regex:
+ 
+regex:
+
  `r'http[s]?://(?:[a-zA-Z]|[0-9]|[$-_@.&+]|[!*\(\),]|(?:%[0-9a-fA-F][0-9a-fA-F]))+'`
 
